@@ -1,0 +1,373 @@
+
+/* =====================================
+   COLLEGE EVENT MANAGEMENT SYSTEM
+   Website Design
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f3f6fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #123b70, #1769aa);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    color: #e1efff;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 9px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #ffffff;
+    color: #123b70;
+}
+
+nav button {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background: #c0392b;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 92%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.07);
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    color: #1769aa;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+section h3 {
+    color: #173b65;
+    font-size: 23px;
+    margin-bottom: 16px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* FORMS */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 650px;
+    margin-top: 20px;
+}
+
+label {
+    font-weight: bold;
+    color: #34445c;
+    margin-top: 8px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #fbfdff;
+    color: #263247;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.12);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* BUTTONS */
+
+button {
+    background: #1769aa;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #104d83;
+    transform: translateY(-1px);
+}
+
+form button {
+    align-self: flex-start;
+    margin-top: 15px;
+}
+
+.danger {
+    background: #dc3545;
+}
+
+.danger:hover {
+    background: #b02a37;
+}
+
+.secondary {
+    background: #64748b;
+}
+
+.secondary:hover {
+    background: #475569;
+}
+
+/* LINKS */
+
+section > a {
+    display: inline-block;
+    background: #1769aa;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 7px;
+    margin: 10px 0 20px;
+}
+
+section > a:hover {
+    background: #104d83;
+}
+
+/* EVENT AND RECORD CARDS */
+
+#featuredEvents,
+#eventsList,
+#myRegistrationsList,
+#proposalsList,
+#savedSchedules,
+#volunteerList,
+#attendanceList,
+#notificationList,
+#manageEvents,
+#venueList,
+#registeredParticipants,
+#feedbackReport {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.event-card,
+.record-card {
+    background: #f7faff;
+    border: 1px solid #dce8f5;
+    border-left: 5px solid #1769aa;
+    border-radius: 9px;
+    padding: 18px;
+    min-width: 0;
+}
+
+.event-card h3,
+.record-card h3 {
+    font-size: 19px;
+    color: #174b7a;
+    margin-bottom: 10px;
+}
+
+.event-card p,
+.record-card p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.record-card button {
+    margin-right: 5px;
+}
+
+/* STATUS */
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.available {
+    background: #d8f5e3;
+    color: #16733b;
+}
+
+.full {
+    background: #ffe0e0;
+    color: #b42318;
+}
+
+/* FILTERS */
+
+#categoryFilter,
+#availabilityFilter {
+    max-width: 250px;
+    margin: 5px 12px 15px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 6px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    section h3 {
+        font-size: 20px;
+    }
+
+    #featuredEvents,
+    #eventsList,
+    #myRegistrationsList,
+    #proposalsList,
+    #savedSchedules,
+    #volunteerList,
+    #attendanceList,
+    #notificationList,
+    #manageEvents,
+    #venueList,
+    #registeredParticipants,
+    #feedbackReport {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 22px 12px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a,
+    nav button {
+        width: 100%;
+        text-align: center;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}

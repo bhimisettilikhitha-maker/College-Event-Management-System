@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>College Event Management System</h1>
+        <p>Discover events • Register • Coordinate • Participate</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#register">Register</a>
+            <a href="#my-registrations">My Registrations</a>
+            <a href="#propose">Propose Event</a>
+            <a href="#approvals">Approvals & Schedule</a>
+            <a href="#volunteers">Volunteers</a>
+            <a href="#attendance">Attendance</a>
+            <a href="#feedback">Feedback</a>
+            <a href="#notifications">Notifications</a>
+            <a href="#admin">Admin</a>
+            <button type="button" id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- LOGIN SECTION -->
+        <section id="home">
+            <h2>WELCOME</h2>
+            <h3>Sign in to your campus event portal</h3>
+            <p>Choose a demo role to explore the project modules.</p>
+
+            <form id="loginForm">
+                <label for="userName">Your Name</label>
+                <input type="text" id="userName"
+                       placeholder="Enter your name" required>
+
+                <label for="userRole">Login as</label>
+                <select id="userRole" required>
+                    <option value="">Select role</option>
+                    <option value="Student">Student</option>
+                    <option value="Faculty / Sponsor">Faculty / Sponsor</option>
+                    <option value="Event Coordinator">Event Coordinator</option>
+                    <option value="Volunteer">Volunteer</option>
+                    <option value="Administrator">Administrator</option>
+                </select>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p>
+                Academic demo: role selection is not secure authentication.
+            </p>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard">
+            <h2>DASHBOARD</h2>
+            <h3>Welcome to campus events</h3>
+            <p>Explore upcoming college events and participate in activities.</p>
+            <a href="#events">Explore Events</a>
+
+            <h3>Featured Events</h3>
+            <div id="featuredEvents">
+                <!-- Featured events will appear here -->
+            </div>
+        </section>
+
+        <!-- EVENTS SECTION -->
+        <section id="events">
+            <h2>DISCOVER</h2>
+            <h3>Upcoming Events</h3>
+
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter">
+                <option value="All">All categories</option>
+                <option value="Technical">Technical</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Sports">Sports</option>
+                <option value="Academic">Academic</option>
+                <option value="Workshop">Workshop</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="availabilityFilter">Availability</label>
+            <select id="availabilityFilter">
+                <option value="All">All availability</option>
+                <option value="Available">Seats available</option>
+                <option value="Full">Full</option>
+            </select>
+
+            <div id="eventsList">
+                <!-- Upcoming events will appear here -->
+            </div>
+        </section>
+
+        <!-- EVENT REGISTRATION -->
+        <section id="register">
+            <h2>PARTICIPATE</h2>
+            <h3>Event Registration</h3>
+
+            <form id="registrationForm">
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName"
+                       placeholder="Enter student name" required>
+
+                <label for="rollNumber">Roll Number</label>
+                <input type="text" id="rollNumber"
+                       placeholder="Enter roll number" required>
+
+                <label for="eventSelect">Select Event</label>
+                <select id="eventSelect" required>
+                    <option value="">Select an event</option>
+                </select>
+
+                <button type="submit">Register Now</button>
+            </form>
+        </section>
+
+        <!-- MY REGISTRATIONS -->
+        <section id="my-registrations">
+            <h2>STUDENT AREA</h2>
+            <h3>My Registrations</h3>
+
+            <div id="myRegistrationsList">
+                <!-- Student registrations will appear here -->
+            </div>
+        </section>
+
+        <!-- EVENT PROPOSAL -->
+        <section id="propose">
+            <h2>FACULTY / SPONSOR</h2>
+            <h3>Submit an Event Proposal</h3>
+
+            <form id="proposalForm">
+                <label for="proposalName">Event Name</label>
+                <input type="text" id="proposalName"
+                       placeholder="Enter event name" required>
+
+                <label for="proposalCategory">Category</label>
+                <select id="proposalCategory" required>
+                    <option value="">Select category</option>
+                    <option value="Technical">Technical</option>
+                    <option value="Cultural">Cultural</option>
+                    <option value="Sports">Sports</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Workshop">Workshop</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="proposalDate">Event Date</label>
+                <input type="date" id="proposalDate" required>
+
+                <label for="expectedParticipants">
+                    Expected Participants
+                </label>
+                <input type="number" id="expectedParticipants"
+                       min="1" placeholder="Number of participants" required>
+
+                <label for="preferredVenue">Preferred Venue</label>
+                <input type="text" id="preferredVenue"
+                       placeholder="Enter preferred venue" required>
+
+                <label for="proposalDescription">Description</label>
+                <textarea id="proposalDescription"
+                          placeholder="Describe your event"
+                          rows="4" required></textarea>
+
+                <button type="submit">Submit Proposal</button>
+            </form>
+        </section>
+
+        <!-- APPROVALS AND SCHEDULE -->
+        <section id="approvals">
+            <h2>EVENT COORDINATION</h2>
+            <h3>Approvals, Venues & Schedule</h3>
+
+            <h3>Event Proposals</h3>
+            <div id="proposalsList">
+                <!-- Event proposals will appear here -->
+            </div>
+
+            <h3>Create / Update Schedule</h3>
+
+            <form id="scheduleForm">
+                <label for="scheduleEvent">Event</label>
+                <select id="scheduleEvent" required>
+                    <option value="">Select event</option>
+                </select>
+
+                <label for="scheduleVenue">Venue</label>
+                <select id="scheduleVenue" required>
+                    <option value="">Select venue</option>
+                </select>
+
+                <label for="startDateTime">Start Date and Time</label>
+                <input type="datetime-local"
+                       id="startDateTime" required>
+
+                <label for="endDateTime">End Date and Time</label>
+                <input type="datetime-local"
+                       id="endDateTime" required>
+
+                <button type="submit">Save Schedule</button>
+            </form>
+
+            <h3>Saved Schedules</h3>
+            <div id="savedSchedules">
+                <!-- Saved schedules will appear here -->
+            </div>
+        </section>
+
+        <!-- VOLUNTEER MANAGEMENT -->
+        <section id="volunteers">
+            <h2>TEAM MANAGEMENT</h2>
+            <h3>Volunteer Coordination</h3>
+
+            <form id="volunteerForm">
+                <label for="volunteerEvent">Event</label>
+                <select id="volunteerEvent" required>
+                    <option value="">Select event</option>
+                </select>
+
+                <label for="volunteerName">Volunteer Name</label>
+                <input type="text" id="volunteerName"
+                       placeholder="Enter volunteer name" required>
+
+                <label for="volunteerRoll">Roll Number</label>
+                <input type="text" id="volunteerRoll"
+                       placeholder="Enter roll number" required>
+
+                <label for="responsibility">Assigned Responsibility</label>
+                <input type="text" id="responsibility"
+                       placeholder="Enter responsibility" required>
+
+                <button type="submit">Assign Volunteer</button>
+            </form>
+
+            <div id="volunteerList">
+                <!-- Assigned volunteers will appear here -->
+            </div>
+        </section>
+
+        <!-- ATTENDANCE -->
+        <section id="attendance">
+            <h2>PARTICIPATION</h2>
+            <h3>Attendance Management</h3>
+
+            <label for="attendanceEvent">Choose Event</label>
+            <select id="attendanceEvent">
+                <option value="">Select event</option>
+            </select>
+
+            <div id="attendanceList">
+                <!-- Attendance records will appear here -->
+            </div>
+        </section>
+
+        <!-- FEEDBACK -->
+        <section id="feedback">
+            <h2>YOUR OPINION</h2>
+            <h3>Submit Event Feedback</h3>
+
+            <form id="feedbackForm">
+                <label for="feedbackEvent">Select Event</label>
+                <select id="feedbackEvent" required>
+                    <option value="">Select event</option>
+                </select>
+
+                <label for="rating">Rating</label>
+                <select id="rating" required>
+                    <option value="">Select rating</option>
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Very good</option>
+                    <option value="3">3 - Good</option>
+                    <option value="2">2 - Fair</option>
+                    <option value="1">1 - Poor</option>
+                </select>
+
+                <label for="comments">Comments</label>
+                <textarea id="comments"
+                          placeholder="Write your feedback"
+                          rows="4"></textarea>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+
+        <!-- NOTIFICATIONS -->
+        <section id="notifications">
+            <h2>UPDATES</h2>
+            <h3>Notifications</h3>
+
+            <div id="notificationList">
+                <!-- Notifications will appear here -->
+            </div>
+        </section>
+
+        <!-- ADMIN DASHBOARD -->
+        <section id="admin">
+            <h2>ADMINISTRATION</h2>
+            <h3>Admin Dashboard</h3>
+
+            <h3>Add a Published Event</h3>
+
+            <form id="eventForm">
+                <label for="eventName">Event Name</label>
+                <input type="text" id="eventName"
+                       placeholder="Enter event name" required>
+
+                <label for="eventCategory">Category</label>
+                <select id="eventCategory" required>
+                    <option value="">Select category</option>
+                    <option value="Technical">Technical</option>
+                    <option value="Cultural">Cultural</option>
+                    <option value="Sports">Sports</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Workshop">Workshop</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="eventDate">Date</label>
+                <input type="date" id="eventDate" required>
+
+                <label for="participantLimit">Participant Limit</label>
+                <input type="number" id="participantLimit"
+                       min="1" placeholder="Enter participant limit" required>
+
+                <label for="eventDescription">Description</label>
+                <textarea id="eventDescription"
+                          placeholder="Enter event description"
+                          rows="4" required></textarea>
+
+                <button type="submit">Add Event</button>
+            </form>
+
+            <h3>Manage Events</h3>
+            <div id="manageEvents">
+                <!-- Manage events here -->
+            </div>
+
+            <h3>Venues</h3>
+
+            <form id="venueForm">
+                <label for="venueName">Venue Name</label>
+                <input type="text" id="venueName"
+                       placeholder="Enter venue name" required>
+
+                <label for="venueLocation">Location</label>
+                <input type="text" id="venueLocation"
+                       placeholder="Enter location" required>
+
+                <label for="venueCapacity">Capacity</label>
+                <input type="number" id="venueCapacity"
+                       min="1" placeholder="Enter capacity" required>
+
+                <button type="submit">Add Venue</button>
+            </form>
+
+            <div id="venueList">
+                <!-- Venues will appear here -->
+            </div>
+
+            <h3>Registered Participants</h3>
+            <div id="registeredParticipants">
+                <!-- Participant details will appear here -->
+            </div>
+
+            <h3>Feedback Report</h3>
+            <div id="feedbackReport">
+                <!-- Feedback reports will appear here -->
+            </div>
+
+            <button type="button" id="exportBtn">
+                Export Registrations (CSV)
+            </button>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>College Event Management System • Academic Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
